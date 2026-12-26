@@ -1,0 +1,48 @@
+{
+  "archive_note": "Original run.sbatch and raw scheduler logs omitted to avoid publishing cluster account/path metadata.",
+  "files": {
+    "README.md": {
+      "gz_bytes": 871,
+      "gz_sha256": "afe59314c6b42b6e78001af37307ae2c19d8afcd4e5b09516b5d78e32e266ff3",
+      "raw_bytes": 871,
+      "raw_sha256": "afe59314c6b42b6e78001af37307ae2c19d8afcd4e5b09516b5d78e32e266ff3"
+    },
+    "problem.json": {
+      "gz_bytes": 3237,
+      "gz_sha256": "999cd69a4c7c8a81c22ff785f572e4ab4a08a0dac4606db76eddb0ff79853ad1",
+      "raw_bytes": 3237,
+      "raw_sha256": "999cd69a4c7c8a81c22ff785f572e4ab4a08a0dac4606db76eddb0ff79853ad1"
+    },
+    "results_0.json.gz": {
+      "gz_bytes": 9258196,
+      "gz_sha256": "8cd6dbdccebbe920596b8efc6f5ac7c6e3c2afd38c5ce115a3425e29e7ac85fc",
+      "raw_bytes": 30948116,
+      "raw_sha256": "68085733c492fc8f63f8f3fa9c03fec30e5a749dad8b366347effc036b01d223"
+    },
+    "results_1.json.gz": {
+      "gz_bytes": 9327752,
+      "gz_sha256": "d07bdae081d7ed4d775a6f3f392fe919d0ed9f111b8d201f9aa4f33d7b6e7ad5",
+      "raw_bytes": 30999008,
+      "raw_sha256": "f92007fa66d86551fd424bb358cefbb03e2743f44cd9ec2c63c459f331852abc"
+    },
+    "results_2.json.gz": {
+      "gz_bytes": 9360300,
+      "gz_sha256": "2c76467c97c5cb9a6d8634280e661cb540ca8679fd8ed6ce2bcbbd332d0e5efd",
+      "raw_bytes": 31072484,
+      "raw_sha256": "ed5e84c7ddd9d56875ed89b11a40571b4c0ebac0d39cd7a26ace1dfc39e8ab8f"
+    },
+    "results_3.json.gz": {
+      "gz_bytes": 9362498,
+      "gz_sha256": "e752fea1b15f85a8e12e52f3d06dd4a9b9648c4c0c1ad8180dfa34c134d33162",
+      "raw_bytes": 31124227,
+      "raw_sha256": "b799cd534edbf85b3d2fa1bb0e243d697789552632555ae7ac8bd9b6fd4c3e6c"
+    },
+    "solve.cpp": {
+      "gz_bytes": 2628,
+      "gz_sha256": "6d77fb3206ddf968890fa99f1f8fefff0b156981defed77dd4adabeee240349e",
+      "raw_bytes": 2628,
+      "raw_sha256": "6d77fb3206ddf968890fa99f1f8fefff0b156981defed77dd4adabeee240349e"
+    }
+  },
+  "problem": "PC-003739"
+}

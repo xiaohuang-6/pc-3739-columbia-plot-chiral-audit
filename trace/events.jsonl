@@ -1,0 +1,8 @@
+{"step":1,"event":"duplicate_check","result":"zero prior PC-3739 or PC-003739 submissions found on OpenRSI-Foundation/physics-commons (issue #3739 belongs to PC-6110)"}
+{"step":2,"event":"primary_sources_inspected","sources":["arXiv:2111.03590","arXiv:2404.00554v3","arXiv:2512.15418v2","arXiv:2603.09977v3"]}
+{"step":3,"event":"archive_compression_and_manifest","shards":4,"total_rows":1048576,"gzip_total_mib":35.58,"gzip_total_mb":37.31}
+{"step":4,"event":"cpp_solver_repair_and_audit","compiler":"g++ -O3 -std=c++17 -Wall -Wextra -Wpedantic -Werror","fix":"min(s_a,s_b,s_c) breakpoint scaling","max_u4_err":"1.594e-09","max_abs_mean":"3.319e-16","max_tail_bound":"6.992e-37","cpp_vs_arb_max_u4_err":"3.829e-16"}
+{"step":5,"event":"thm12_arb80_certified","scaling_diff_80d":"5.015e-73","tri_arb_err_80d":"5.359e-74","fix_thm2":"9/1024 and 3/1024 exact leading coefficients","v16384_da_eq_ratio":1.003495,"v16384_B4_max_ratio":1.001703}
+{"step":6,"event":"thm3_frg_wetterich_audit","wetterich_exact":"7/7","large_Nf_eq4_exact":true,"fix_newton":"pole-free numerator clearing and damped Newton in O(1)-rescaled coords","fp_checked":19,"fp_rd_mismatches":0,"fp_max_abs_diff":"4.884e-06","ct1_50_resid":"8.485e-79","verbatim_typos":6}
+{"step":7,"event":"thm4_literature_audit","lit_2603_pade_exact":"6/6","lit_2603_dE_max_re_diff":0.0055,"lit_2603_dE_max_im_diff":0.0066,"lit_2603_table_S2_max_diff":0.1585,"lit_2603_typos":4,"lit_2512_beta_fits":6,"lit_2512_poly_fits":6}
+{"step":8,"event":"manifest_verify_tamper_ready","tamper_cases":14,"claim_type":"partial_result"}

@@ -1,0 +1,468 @@
+{
+  "fp_max_abs_diff_vs_paper": "4.884e-06",
+  "fp_rd_mismatches": 0,
+  "fp_results": [
+    {
+      "Nf": "inf",
+      "eigs_re": [
+        -1.302776,
+        -1.0,
+        2.302776
+      ],
+      "fp": "O(inf)",
+      "g1_exact": "4.386490845",
+      "g1_paper": "4.38649",
+      "g2_exact": "0.0",
+      "g2_paper": "0",
+      "m2_exact": "-0.3333333333",
+      "m2_paper": "-0.33333",
+      "max_abs_diff": "3.333e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "2.530e-80"
+    },
+    {
+      "Nf": "inf",
+      "eigs_re": [
+        -10.132328,
+        -2.078529,
+        0.925378
+      ],
+      "fp": "B2_inf",
+      "g1_exact": "-7.326677111",
+      "g1_paper": "-7.32668",
+      "g2_exact": "6.05216183",
+      "g2_paper": "6.05216",
+      "m2_exact": "0.03981203415",
+      "m2_paper": "0.039812",
+      "max_abs_diff": "2.889e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "9.277e-80"
+    },
+    {
+      "Nf": "inf",
+      "eigs_re": [
+        -1.223794,
+        2.60862,
+        3.070686
+      ],
+      "fp": "C1_inf",
+      "g1_exact": "4.890389206",
+      "g1_paper": "4.89039",
+      "g2_exact": "-0.549782174",
+      "g2_paper": "-0.54978",
+      "m2_exact": "-0.3735146959",
+      "m2_paper": "-0.37351",
+      "max_abs_diff": "4.696e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "9.488e-81"
+    },
+    {
+      "Nf": 50,
+      "eigs_re": [
+        -1.3026,
+        -1.007123,
+        2.30339
+      ],
+      "fp": "O(2Nf^2)",
+      "g1_exact": "0.001753894689",
+      "g1_paper": "0.0017538",
+      "g2_exact": "0.0",
+      "g2_paper": "0",
+      "m2_exact": "-0.3334211465",
+      "m2_paper": "-0.33342",
+      "max_abs_diff": "1.147e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "8.236e-84"
+    },
+    {
+      "Nf": 50,
+      "eigs_re": [
+        -9.899014,
+        -2.079484,
+        0.924516
+      ],
+      "fp": "B2_50",
+      "g1_exact": "-0.002944826201",
+      "g1_paper": "-0.0029448",
+      "g2_exact": "0.1215193356",
+      "g2_paper": "0.12152",
+      "m2_exact": "0.04030365194",
+      "m2_paper": "0.040303",
+      "max_abs_diff": "6.644e-07",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "5.271e-82"
+    },
+    {
+      "Nf": 50,
+      "eigs_re": [
+        -1.220774,
+        2.621646,
+        3.154498
+      ],
+      "fp": "C1_50",
+      "g1_exact": "0.0019579076",
+      "g1_paper": "0.0019579",
+      "g2_exact": "-0.01119839361",
+      "g2_paper": "-0.011198",
+      "m2_exact": "-0.3750852128",
+      "m2_paper": "-0.37509",
+      "max_abs_diff": "4.787e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "3.163e-81"
+    },
+    {
+      "Nf": 50,
+      "eigs_re": [
+        -1.302596,
+        2.303404,
+        38178.22233
+      ],
+      "fp": "Ct1_50",
+      "g1_exact": "0.001755659088",
+      "g1_paper": "0.0017556",
+      "g2_exact": "-8.829078822e-5",
+      "g2_paper": "-0.000088291",
+      "m2_exact": "-0.3334231626",
+      "m2_paper": "-0.33342",
+      "max_abs_diff": "3.163e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "8.485e-79"
+    },
+    {
+      "Nf": 20,
+      "eigs_re": [
+        -1.301746,
+        -1.042094,
+        2.306376
+      ],
+      "fp": "O(2Nf^2)",
+      "g1_exact": "0.01093886041",
+      "g1_paper": "0.010939",
+      "g2_exact": "0.0",
+      "g2_paper": "0",
+      "m2_exact": "-0.3338474473",
+      "m2_paper": "-0.33385",
+      "max_abs_diff": "2.553e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "3.163e-81"
+    },
+    {
+      "Nf": 20,
+      "eigs_re": [
+        -8.81273,
+        -2.085092,
+        0.919476
+      ],
+      "fp": "B2_20",
+      "g1_exact": "-0.01891456666",
+      "g1_paper": "-0.018915",
+      "g2_exact": "0.3104267173",
+      "g2_paper": "0.31043",
+      "m2_exact": "0.04319214902",
+      "m2_paper": "0.043192",
+      "max_abs_diff": "3.283e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "3.163e-81"
+    },
+    {
+      "Nf": 20,
+      "eigs_re": [
+        -1.203518,
+        2.698214,
+        3.64337
+      ],
+      "fp": "C1_20",
+      "g1_exact": "0.01228689395",
+      "g1_paper": "0.012287",
+      "g2_exact": "-0.03072805712",
+      "g2_paper": "-0.030728",
+      "m2_exact": "-0.3841128316",
+      "m2_paper": "-0.38411",
+      "max_abs_diff": "2.832e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "1.054e-81"
+    },
+    {
+      "Nf": 20,
+      "eigs_re": [
+        -1.301581,
+        2.306951,
+        1015.943538
+      ],
+      "fp": "Ct1_20",
+      "g1_exact": "0.01100976273",
+      "g1_paper": "0.011010",
+      "g2_exact": "-0.00142528943",
+      "g2_paper": "-0.0014253",
+      "m2_exact": "-0.3339294597",
+      "m2_paper": "-0.33393",
+      "max_abs_diff": "5.403e-07",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "8.686e-80"
+    },
+    {
+      "Nf": 10,
+      "eigs_re": [
+        -1.29959,
+        -1.138855,
+        2.313942
+      ],
+      "fp": "O(2Nf^2)",
+      "g1_exact": "0.04342986164",
+      "g1_paper": "0.043430",
+      "g2_exact": "0.0",
+      "g2_paper": "0",
+      "m2_exact": "-0.334924226",
+      "m2_paper": "-0.33492",
+      "max_abs_diff": "4.226e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "1.054e-81"
+    },
+    {
+      "Nf": 10,
+      "eigs_re": [
+        -6.183891,
+        -2.115871,
+        0.892438
+      ],
+      "fp": "B2_10",
+      "g1_exact": "-0.08642142469",
+      "g1_paper": "-0.086421",
+      "g2_exact": "0.6831721795",
+      "g2_paper": "0.68317",
+      "m2_exact": "0.05916311943",
+      "m2_paper": "0.059163",
+      "max_abs_diff": "2.179e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "5.271e-81"
+    },
+    {
+      "Nf": 10,
+      "eigs_re": [
+        -1.112405,
+        3.174038,
+        6.690596
+      ],
+      "fp": "C1_10",
+      "g1_exact": "0.04887551002",
+      "g1_paper": "0.048876",
+      "g2_exact": "-0.08258086175",
+      "g2_paper": "-0.082581",
+      "m2_exact": "-0.4335587219",
+      "m2_paper": "-0.43356",
+      "max_abs_diff": "1.278e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "6.589e-82"
+    },
+    {
+      "Nf": 10,
+      "eigs_re": [
+        -1.296616,
+        2.324447,
+        71.471027
+      ],
+      "fp": "Ct1_10",
+      "g1_exact": "0.04466942317",
+      "g1_paper": "0.044669",
+      "g2_exact": "-0.01266672359",
+      "g2_paper": "-0.012667",
+      "m2_exact": "-0.3364114158",
+      "m2_paper": "-0.33641",
+      "max_abs_diff": "1.416e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "1.773e-80"
+    },
+    {
+      "Nf": 6,
+      "eigs_re": [
+        -1.29912,
+        -1.250951,
+        2.315597
+      ],
+      "fp": "O(2Nf^2)",
+      "g1_exact": "0.1185511441",
+      "g1_paper": "0.11855",
+      "g2_exact": "0.0",
+      "g2_paper": "0",
+      "m2_exact": "-0.3351590478",
+      "m2_paper": "-0.33516",
+      "max_abs_diff": "1.144e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "1.054e-81"
+    },
+    {
+      "Nf": 6,
+      "eigs_re": [
+        -2.680403,
+        -1.560432,
+        0.531919
+      ],
+      "fp": "B2_6",
+      "g1_exact": "-1.234144697",
+      "g1_paper": "-1.23414",
+      "g2_exact": "3.80527028",
+      "g2_paper": "3.80527",
+      "m2_exact": "0.4027623255",
+      "m2_paper": "0.40276",
+      "max_abs_diff": "4.697e-06",
+      "rd_exact": 2,
+      "rd_match": true,
+      "rd_paper": 2,
+      "resid_orig": "1.518e-79"
+    },
+    {
+      "Nf": 6,
+      "eigs_re": [
+        -3.370676,
+        0.283787,
+        3.634582
+      ],
+      "fp": "C1_6",
+      "g1_exact": "-6.459419191",
+      "g1_paper": "-6.45942",
+      "g2_exact": "16.76628488",
+      "g2_paper": "16.76628",
+      "m2_exact": "1.090835355",
+      "m2_paper": "1.09084",
+      "max_abs_diff": "4.884e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "7.253e-79"
+    },
+    {
+      "Nf": 6,
+      "eigs_re": [
+        -1.272638,
+        2.412101,
+        13.383233
+      ],
+      "fp": "Ct1_6",
+      "g1_exact": "0.129335899",
+      "g1_paper": "0.12934",
+      "g2_exact": "-0.06953571811",
+      "g2_paper": "-0.069536",
+      "m2_exact": "-0.3484772545",
+      "m2_paper": "-0.34848",
+      "max_abs_diff": "4.101e-06",
+      "rd_exact": 1,
+      "rd_match": true,
+      "rd_paper": 1,
+      "resid_orig": "6.733e-81"
+    }
+  ],
+  "fp_total_checked": 19,
+  "large_Nf_eq4_exact": true,
+  "o_inf_closed_form": {
+    "G1": "4*pi^2/9",
+    "G1_err": "7.140e-11",
+    "G2": "0",
+    "m2": "-1/3",
+    "m2_err": "3.333e-11"
+  },
+  "verbatim_typos": [
+    {
+      "excerpt": "see Eq. (\\ref{Eq:Vnoan}) for the corresponding potential",
+      "issue": "Cross-reference points to the N_f=2 anomalous potential Eq. (Eq:Vnoan) instead of the anomaly-free potential Eq. (Eq:Vch).",
+      "line": 238
+    },
+    {
+      "excerpt": "\\omega_{ij} = \\partial \\beta_i / \\beta g_j",
+      "issue": "Missing \\partial in denominator; should be \\partial \\beta_i / \\partial g_j.",
+      "line": 277
+    },
+    {
+      "excerpt": "d_{Lij\\neq 0,8}",
+      "issue": "Index 8 is hardcoded from N=3 (Gell-Mann T_8) instead of generic L = N^2 - 1.",
+      "line": 608
+    },
+    {
+      "excerpt": "- \\frac{2}{N_f}\\frac{\\partial I_1}{\\partial s_i} \\frac{\\partial I_1}{\\partial s_j}-\\frac{2}{N_f}\\frac{\\partial^2 I_1}{\\partial s_i \\partial s_j}",
+      "issue": "Missing factor of I_1 multiplying the second derivative term, and field label switches from \\phi_i,\\phi_j to s_i,s_j.",
+      "line": 635
+    },
+    {
+      "excerpt": "+ \\frac{6}{N_f}I_1^2 \\frac{\\partial I_1}{\\partial \\phi_i}",
+      "issue": "Denominator is N_f instead of N_f^2 (differentiating +2 I_1^3 / N_f^2 gives +6 I_1^2 / N_f^2).",
+      "line": 636
+    },
+    {
+      "excerpt": "\\frac{\\partial A_m}{\\partial s_j}=s^a d_{ajm}+\\pi^a f_{ajm}, \\quad \\frac{\\partial A_m}{\\partial s_j}=\\pi^a d_{ajm}-s^a f_{ajm}",
+      "issue": "Second partial derivative repeats \\partial s_j instead of \\partial \\pi_j.",
+      "line": 657
+    }
+  ],
+  "verbatim_typos_count": 6,
+  "wetterich_details": {
+    "Nf=10": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    },
+    "Nf=11": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    },
+    "Nf=12": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    },
+    "Nf=13": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    },
+    "Nf=7": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    },
+    "Nf=8": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    },
+    "Nf=9": {
+      "exact_zero": true,
+      "nonzero_residuals": {}
+    }
+  },
+  "wetterich_exact_matches": "7/7",
+  "wetterich_nf_checked": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ]
+}

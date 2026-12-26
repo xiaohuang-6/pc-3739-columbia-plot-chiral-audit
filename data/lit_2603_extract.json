@@ -1,0 +1,36 @@
+{
+  "arxiv_id": "2603.09977",
+  "version": "v3",
+  "authors": "Shi Chen, Aleksey Cherman, Robert D. Pisarski",
+  "title": "Does hot QCD have a conformal manifold in the chiral limit?",
+  "journal": "Phys. Rev. Lett. 137, 061903 (2026)",
+  "doi": "10.1103/nvtc-jw59",
+  "source_files": ["main_prl_v2.tex", "supplemental_prl.tex"],
+  "table_S1_Delta_E": [
+    {"Nf": 2, "p31": [1.64, 0.05], "p22": [1.94, 0.56], "p13": [1.76, 0.01]},
+    {"Nf": 3, "p31": [1.71, 0.18], "p22": [1.76, 0.67], "p13": [1.77, 0.01]},
+    {"Nf": 4, "p31": [1.72, 0.31], "p22": [1.64, 0.71], "p13": [1.77, 0.02]},
+    {"Nf": 5, "p31": [1.69, 0.39], "p22": [1.56, 0.72], "p13": [1.78, 0.03]},
+    {"Nf": 6, "p31": [1.66, 0.44], "p22": [1.51, 0.72], "p13": [1.78, 0.03]},
+    {"Nf": 7, "p31": [1.64, 0.47], "p22": [1.48, 0.72], "p13": [1.78, 0.03]}
+  ],
+  "table_S2_Delta_U_reduced": {
+    "p11": [0.54, 0.02],
+    "p21": [0.64, 0.02],
+    "p12": [0.67, 0.02]
+  },
+  "table_S3_Delta_U": [
+    {"Nf": 2, "val": [0.54, 0.02]},
+    {"Nf": 3, "val": [0.64, 0.02]},
+    {"Nf": 4, "val": [0.67, 0.02]},
+    {"Nf": 5, "val": [0.69, 0.02]},
+    {"Nf": 6, "val": [0.70, 0.02]},
+    {"Nf": 7, "val": [0.71, 0.02]}
+  ],
+  "verbatim_typos": [
+    {"file": "supplemental_prl.tex", "line": 188, "excerpt": "\\cite{...,Aoki:2012yj,Aoki:2012yj,...}", "issue": "Duplicate citation key Aoki:2012yj."},
+    {"file": "supplemental_prl.tex", "line": 433, "excerpt": "\\Delta_{U}(1)/\\bigl(1-1/N_f^2\\bigr) & 0.54\\pm 0.02 & 0.64\\pm 0.02 & 0.67\\pm 0.02", "issue": "Table S2 entries match N_f=2,3,4 values of Table S3 rather than the N_f-independent reduced Padé-Borel integrals (checked programmatically)."},
+    {"file": "supplemental_prl.tex", "line": 441, "excerpt": "\\Delta_{U}(1)|_{[1/1]}, \\Delta_{U}(1)|_{[2/1]}, and \\Delta_{U}(1)|_{[2/1]}", "issue": "Repeats [2/1] instead of [1/2]."},
+    {"file": "supplemental_prl.tex", "line": 443, "excerpt": "as we summarize in Table~\\ref{tab:Pade_sums_U}", "issue": "Cross-reference points to tab:Pade_sums_U instead of tab:Pade_sums_phi'."}
+  ]
+}

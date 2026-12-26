@@ -1,0 +1,39 @@
+{
+  "arxiv_id": "2404.00554",
+  "version": "v3",
+  "authors": "G. Fejos, T. Hatsuda",
+  "title": "Order of the SU(N_f) x SU(N_f) chiral transition via the functional renormalization group",
+  "report": "RIKEN-iTHEMS-Report-24",
+  "source_file": "chiralNf_revised.tex",
+  "table_I_large_Nf": [
+    {"fp": "O(inf)", "m2": "-0.33333", "g1": "4.38649", "g2": "0", "rd": 2},
+    {"fp": "B2_inf", "m2": "0.039812", "g1": "-7.32668", "g2": "6.05216", "rd": 2},
+    {"fp": "C1_inf", "m2": "-0.37351", "g1": "4.89039", "g2": "-0.54978", "rd": 1}
+  ],
+  "table_II_finite_Nf": [
+    {"Nf": 50, "fp": "O(2Nf^2)", "m2": "-0.33342", "g1": "0.0017538", "g2": "0", "rd": 2},
+    {"Nf": 50, "fp": "B2_50", "m2": "0.040303", "g1": "-0.0029448", "g2": "0.12152", "rd": 2},
+    {"Nf": 50, "fp": "C1_50", "m2": "-0.37509", "g1": "0.0019579", "g2": "-0.011198", "rd": 1},
+    {"Nf": 50, "fp": "Ct1_50", "m2": "-0.33342", "g1": "0.0017556", "g2": "-0.000088291", "rd": 1},
+    {"Nf": 20, "fp": "O(2Nf^2)", "m2": "-0.33385", "g1": "0.010939", "g2": "0", "rd": 2},
+    {"Nf": 20, "fp": "B2_20", "m2": "0.043192", "g1": "-0.018915", "g2": "0.31043", "rd": 2},
+    {"Nf": 20, "fp": "C1_20", "m2": "-0.38411", "g1": "0.012287", "g2": "-0.030728", "rd": 1},
+    {"Nf": 20, "fp": "Ct1_20", "m2": "-0.33393", "g1": "0.011010", "g2": "-0.0014253", "rd": 1},
+    {"Nf": 10, "fp": "O(2Nf^2)", "m2": "-0.33492", "g1": "0.043430", "g2": "0", "rd": 2},
+    {"Nf": 10, "fp": "B2_10", "m2": "0.059163", "g1": "-0.086421", "g2": "0.68317", "rd": 2},
+    {"Nf": 10, "fp": "C1_10", "m2": "-0.43356", "g1": "0.048876", "g2": "-0.082581", "rd": 1},
+    {"Nf": 10, "fp": "Ct1_10", "m2": "-0.33641", "g1": "0.044669", "g2": "-0.012667", "rd": 1},
+    {"Nf": 6, "fp": "O(2Nf^2)", "m2": "-0.33516", "g1": "0.11855", "g2": "0", "rd": 2},
+    {"Nf": 6, "fp": "B2_6", "m2": "0.40276", "g1": "-1.23414", "g2": "3.80527", "rd": 2},
+    {"Nf": 6, "fp": "C1_6", "m2": "1.09084", "g1": "-6.45942", "g2": "16.76628", "rd": 1},
+    {"Nf": 6, "fp": "Ct1_6", "m2": "-0.34848", "g1": "0.12934", "g2": "-0.069536", "rd": 1}
+  ],
+  "verbatim_typos": [
+    {"line": 238, "excerpt": "see Eq. (\\ref{Eq:Vnoan}) for the corresponding potential", "issue": "Cross-reference points to the N_f=2 anomalous potential Eq. (Eq:Vnoan) instead of the anomaly-free potential Eq. (Eq:Vch)."},
+    {"line": 277, "excerpt": "\\omega_{ij} = \\partial \\beta_i / \\beta g_j", "issue": "Missing \\partial in denominator; should be \\partial \\beta_i / \\partial g_j."},
+    {"line": 608, "excerpt": "d_{Lij\\neq 0,8}", "issue": "Index 8 is hardcoded from N=3 (Gell-Mann T_8) instead of generic L = N^2 - 1."},
+    {"line": 635, "excerpt": "- \\frac{2}{N_f}\\frac{\\partial I_1}{\\partial s_i} \\frac{\\partial I_1}{\\partial s_j}-\\frac{2}{N_f}\\frac{\\partial^2 I_1}{\\partial s_i \\partial s_j}", "issue": "Missing factor of I_1 multiplying the second derivative term, and field label switches from \\phi_i,\\phi_j to s_i,s_j."},
+    {"line": 636, "excerpt": "+ \\frac{6}{N_f}I_1^2 \\frac{\\partial I_1}{\\partial \\phi_i}", "issue": "Denominator is N_f instead of N_f^2 (differentiating +2 I_1^3 / N_f^2 gives +6 I_1^2 / N_f^2)."},
+    {"line": 657, "excerpt": "\\frac{\\partial A_m}{\\partial s_j}=s^a d_{ajm}+\\pi^a f_{ajm}, \\quad \\frac{\\partial A_m}{\\partial s_j}=\\pi^a d_{ajm}-s^a f_{ajm}", "issue": "Second partial derivative repeats \\partial s_j instead of \\partial \\pi_j."}
+  ]
+}

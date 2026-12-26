@@ -1,0 +1,67 @@
+{
+  "id": "PC-003739",
+  "no": 3739,
+  "title": "Universality classes of the continuum massless chiral phase transition across the Columbia plot",
+  "summary": "In three-color quantum chromodynamics at zero baryon density with two massless light quark flavors (m_u = m_d = 0) and a tunable strange quark mass m_s ranging from…",
+  "statement": "In three-color quantum chromodynamics at zero baryon density with two massless light quark flavors (m_u = m_d = 0) and a tunable strange quark mass m_s ranging from infinity (the two-flavor limit N_f = 2) down to zero (the three-flavor chiral limit N_f = 3), recent lattice extrapolations suggest that the thermal chiral restoration transition may be second order all along the m_{u,d} = 0 edge of the Columbia plot rather than switching to first order below a tricritical strange mass. Assuming a continuous transition along this chiral boundary, determine the three-dimensional universality classes and critical exponents at the N_f = 2 endpoint (where 3D O(4) and U(2)_L x U(2)_R / U(2)_V compete depending on effective U(1)_A symmetry restoration), at the N_f = 3 corner (with SU(3)_L x SU(3)_R chiral symmetry), and for intermediate finite strange quark masses 0 < m_s < infinity.",
+  "field": "nuclear",
+  "sub": "other",
+  "also": [
+    "high_energy",
+    "statistical"
+  ],
+  "tags": [
+    "Columbia plot",
+    "universality class",
+    "critical exponents",
+    "chiral phase transition",
+    "axial U(1) anomaly",
+    "conformal manifold"
+  ],
+  "type": "computational_prediction",
+  "status": "open",
+  "recently_solved": false,
+  "year": 2021,
+  "evidence": "E3",
+  "tier": "research_frontier",
+  "checked": "2026-12-01",
+  "sources": [
+    {
+      "title": "Lattice Constraints on the QCD Chiral Phase Transition at Finite Temperature and Baryon Density",
+      "venue": "Symmetry Volume 13 Issue 11 (2021)",
+      "year": 2021,
+      "url": "https://arxiv.org/abs/2111.03590",
+      "role": "posed"
+    },
+    {
+      "venue": "arXiv preprint",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2512.15418",
+      "role": "restated as open"
+    },
+    {
+      "venue": "Phys. Rev. Lett.",
+      "year": 2026,
+      "url": "https://arxiv.org/abs/2603.09977",
+      "role": "restated as open"
+    }
+  ],
+  "verification": "expert",
+  "settled": [
+    {
+      "text": "Constrains candidate 3D CFT descriptions via mixed 't Hooft anomalies and conjectures a beyond-Landau SU(N_f)_{theta_B} universality class, noting its existence and QCD realization remain open.",
+      "url": "https://arxiv.org/abs/2603.09977",
+      "locator": ""
+    },
+    {
+      "text": "Analyzes O(phi^6) FRG fixed points of 3D U(N_f) x U(N_f) models with and without axial anomaly restoration.",
+      "url": "https://arxiv.org/abs/2404.00554",
+      "locator": ""
+    }
+  ],
+  "still_open": "In three-color quantum chromodynamics at zero baryon density with two massless light quark flavors (m_u = m_d = 0) and a tunable strange quark mass m_s ranging from infinity (the two-flavor limit N_f = 2) down to zero (the three-flavor chiral limit N_f = 3), recent lattice extrapolations suggest…",
+  "still_open_source": {
+    "url": "https://arxiv.org/abs/2512.15418",
+    "locator": "Sec. 1"
+  }
+}

@@ -1,0 +1,8 @@
+PC-3739 VERIFICATION SUITE
+[PASS] manifest SHA-256: 28/28 files verified
+[PASS] archive replay: 1048576 rows, max_u4_err=1.594e-09, max_abs_mean=3.319e-16, k4_arch_positive=0, tail_ub=6.992e-37
+[PASS] solve_fixed ISO C++17: conv_max_u4=1.321e-13, vs_arb_max_u4=3.829e-16
+[PASS] Theorems 1-2 (Arb 80-dps): scaling_diff=5.015e-73, tri_err=5.359e-74, V=16384 da_eq_ratio=1.003495, B4_max_ratio=1.001703
+[PASS] Theorem 3 (arXiv:2404.00554): wetterich=7/7, large_Nf_eq4=True, fps=19 rd_mismatches=0 max_diff=4.884e-06, typos=6
+[PASS] Theorem 4 (arXiv:2603.09977 + 2512.15418): pade=6/6, dE_re_diff=0.0055, dE_im_diff=0.0066, S2_max_diff=0.1585, typos=4, fits=6+6
+SUMMARY_JSON={"archived_k4_arch_positive":0,"archived_max_abs_mean":"3.319e-16","archived_max_k4_rel_err":"9.610e-09","archived_max_susc_rel_err":"3.248e-09","archived_max_tail_bound":"6.992e-37","archived_max_u4_err":"1.594e-09","archived_rows":1048576,"claim_type":"partial_result","cpp_solver_conv_max_u4":"1.321e-13","cpp_vs_arb_max_u4_err":"3.829e-16","lit_2404_fp_checked":19,"lit_2404_fp_max_diff":"4.884e-06","lit_2404_fp_rd_mismatches":0,"lit_2404_large_nf_eq4_exact":true,"lit_2404_typos":6,"lit_2404_wetterich_exact":"7/7","lit_2512_beta_fits":6,"lit_2512_poly_fits":6,"lit_2603_dE_max_im_diff":0.0066,"lit_2603_dE_max_re_diff":0.0055,"lit_2603_series_pade_exact":"6/6","lit_2603_table_S2_max_diff":0.1585,"lit_2603_typos":4,"problem":"PC-003739","tamper_tests_rejected":"14/14","thm1_B4_quartic":"4/pi","thm1_B4_tri":"2*pi/(3*sqrt(3))","thm1_scaling_diff_80d":"5.015e-73","thm1_tri_arb_err_80d":"5.359e-74","thm2_v16384_B4_max_ratio":1.001703,"thm2_v16384_da_eq_ratio":1.003495}

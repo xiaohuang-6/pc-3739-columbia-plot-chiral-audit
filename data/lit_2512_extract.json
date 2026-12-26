@@ -1,0 +1,56 @@
+{
+  "arxiv_id": "2512.15418",
+  "version": "v2",
+  "authors": "Alfredo D'Ambrosio, Michael Fromm, Reinhold Kaiser, Owe Philipsen",
+  "title": "On the nature of the QCD chiral phase transition with imaginary chemical potential",
+  "journal": "Eur. Phys. J. C 86, 859 (2026)",
+  "doi": "10.1140/epjc/s10052-026-15947-y",
+  "mu_i_over_T": "0.81*pi/3",
+  "B4_Z2_ref": [1.6044, 0.0010],
+  "amc_betac": [
+    {"Nt": 4, "Nf": 1.8, "amc": 0.0023, "amc_err": 0.0008, "betac": 5.3162, "betac_err": 0.0013},
+    {"Nt": 4, "Nf": 1.9, "amc": 0.0032, "amc_err": 0.0005, "betac": 5.3007, "betac_err": 0.0008},
+    {"Nt": 4, "Nf": 2.0, "amc": 0.0054, "amc_err": 0.0006, "betac": 5.2879, "betac_err": 0.0011},
+    {"Nt": 4, "Nf": 2.1, "amc": 0.0079, "amc_err": 0.0006, "betac": 5.2757, "betac_err": 0.0011},
+    {"Nt": 4, "Nf": 2.2, "amc": 0.0098, "amc_err": 0.0006, "betac": 5.2628, "betac_err": 0.0011},
+    {"Nt": 4, "Nf": 2.3, "amc": 0.0126, "amc_err": 0.0005, "betac": 5.2517, "betac_err": 0.0009},
+    {"Nt": 4, "Nf": 3.6, "amc": 0.0494, "amc_err": 0.0011, "betac": 5.1315, "betac_err": 0.0020},
+    {"Nt": 4, "Nf": 4.0, "amc": 0.0596, "amc_err": 0.0010, "betac": 5.0993, "betac_err": 0.0018},
+    {"Nt": 4, "Nf": 4.5, "amc": 0.0731, "amc_err": 0.0011, "betac": 5.0635, "betac_err": 0.0020},
+    {"Nt": 4, "Nf": 5.0, "amc": 0.0872, "amc_err": 0.0011, "betac": 5.0324, "betac_err": 0.0020},
+    {"Nt": 4, "Nf": 6.0, "amc": 0.1119, "amc_err": 0.0012, "betac": 4.9732, "betac_err": 0.0023},
+    {"Nt": 6, "Nf": 3.0, "amc": 0.0021, "amc_err": 0.0003, "betac": 5.2292, "betac_err": 0.0013},
+    {"Nt": 6, "Nf": 3.3, "amc": 0.00433, "amc_err": 0.00020, "betac": 5.1877, "betac_err": 0.0009},
+    {"Nt": 6, "Nf": 3.6, "amc": 0.0069, "amc_err": 0.0003, "betac": 5.1490, "betac_err": 0.0013},
+    {"Nt": 6, "Nf": 4.0, "amc": 0.0107, "amc_err": 0.0003, "betac": 5.1010, "betac_err": 0.0014},
+    {"Nt": 6, "Nf": 4.5, "amc": 0.0151, "amc_err": 0.0004, "betac": 5.0425, "betac_err": 0.0016},
+    {"Nt": 6, "Nf": 5.0, "amc": 0.02082, "amc_err": 0.00025, "betac": 4.9913, "betac_err": 0.0010},
+    {"Nt": 6, "Nf": 6.0, "amc": 0.0320, "amc_err": 0.0004, "betac": 4.8960, "betac_err": 0.0014},
+    {"Nt": 8, "Nf": 4.0, "amc": 0.00164, "amc_err": 0.00026, "betac": 5.1122, "betac_err": 0.0018},
+    {"Nt": 8, "Nf": 4.5, "amc": 0.00309, "amc_err": 0.00018, "betac": 5.0367, "betac_err": 0.0014},
+    {"Nt": 8, "Nf": 5.0, "amc": 0.00499, "amc_err": 0.00017, "betac": 4.9676, "betac_err": 0.0012},
+    {"Nt": 8, "Nf": 5.5, "amc": 0.00663, "amc_err": 0.00017, "betac": 4.8990, "betac_err": 0.0012},
+    {"Nt": 8, "Nf": 6.0, "amc": 0.00879, "amc_err": 0.00019, "betac": 4.8359, "betac_err": 0.0013}
+  ],
+  "tab_nf_fits": [
+    {"Nt": 4, "D2": [13, 8], "D1": [2.1, 2.2], "nf_tric": [1.54, 0.15], "am_max": 0.015, "dof": 3, "chi2_dof": 0.316},
+    {"Nt": 6, "D2": [54, 10], "D1": [0.0, 2.6], "nf_tric": [2.61, 0.17], "am_max": 0.018, "dof": 2, "chi2_dof": 0.345},
+    {"Nt": 8, "D2": [110, 40], "D1": [2, 9], "nf_tric": [3.2, 0.5], "am_max": 0.01, "dof": 2, "chi2_dof": 0.589}
+  ],
+  "tab_beta_fits": [
+    {"Nt": 4, "form": "LO+NLO", "C2": [-1.43, 0.15], "C1": [-0.30, 0.07], "beta_tric": [5.347, 0.007], "am_max": 0.08, "dof": 6, "chi2_dof": 0.494},
+    {"Nt": 4, "form": "NLO", "C2": [-2.11, 0.05], "C1": null, "beta_tric": [5.3204, 0.0024], "am_max": 0.08, "dof": 7, "chi2_dof": 3.02},
+    {"Nt": 6, "form": "LO+NLO", "C2": [-3.7, 1.0], "C1": [-0.8, 0.3], "beta_tric": [5.325, 0.024], "am_max": 0.03, "dof": 3, "chi2_dof": 0.623},
+    {"Nt": 6, "form": "NLO", "C2": [-6.17, 0.14], "C1": null, "beta_tric": [5.267, 0.004], "am_max": 0.03, "dof": 4, "chi2_dof": 1.65},
+    {"Nt": 8, "form": "LO+NLO", "C2": [-10, 6], "C1": [-1.5, 1.5], "beta_tric": [5.28, 0.09], "am_max": 0.01, "dof": 2, "chi2_dof": 0.834},
+    {"Nt": 8, "form": "NLO", "C2": [-16.3, 0.6], "C1": null, "beta_tric": [5.200, 0.010], "am_max": 0.01, "dof": 3, "chi2_dof": 0.860}
+  ],
+  "tab_poly_fits": [
+    {"Nf": 4.0, "form": "LO+NLO", "F3": null, "F2": [1.8, 0.3], "F1": [-0.21, 0.05], "dof": 1, "chi2_dof": 76.4},
+    {"Nf": 4.0, "form": "NLO+NNLO", "F3": [6.81, 0.04], "F2": [-0.749, 0.008], "F1": null, "dof": 1, "chi2_dof": 0.0578},
+    {"Nf": 5.0, "form": "LO+NLO", "F3": null, "F2": [2.33, 0.25], "F1": [-0.26, 0.04], "dof": 1, "chi2_dof": 63.1},
+    {"Nf": 5.0, "form": "NLO+NNLO", "F3": [8.7, 0.9], "F2": [-0.73, 0.15], "F1": null, "dof": 1, "chi2_dof": 31.2},
+    {"Nf": 6.0, "form": "LO+NLO", "F3": null, "F2": [2.99, 0.05], "F1": [-0.305, 0.007], "dof": 1, "chi2_dof": 1.87},
+    {"Nf": 6.0, "form": "NLO+NNLO", "F3": [10.0, 1.9], "F2": [-0.6, 0.3], "F1": null, "dof": 1, "chi2_dof": 119}
+  ]
+}
